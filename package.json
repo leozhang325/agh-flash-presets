@@ -1,0 +1,51 @@
+{
+  "name": "@leozhang325/flash-presets",
+  "version": "0.3.5",
+  "private": false,
+  "type": "module",
+  "description": "精简预设社区插件：两个 agent 预设（精简·PTC v3 13 条规则，默认；精简·PTC v3 balance 3 条规则）、运行时参数调节建议与内置 shell 工具。",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "agent-preset",
+    "preset",
+    "flash",
+    "token-efficiency"
+  ],
+  "author": "LarryE135 (https://github.com/LarryE135)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LarryE135/dsh-flash-presets.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LarryE135/dsh-flash-presets/issues"
+  },
+  "engines": {
+    "node": ">=22.15",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "assets/"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "publishedVersion": "0.3.5"
+}
